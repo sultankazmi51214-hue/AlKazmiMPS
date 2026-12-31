@@ -1,0 +1,11 @@
+<resources>
+    <color name="green">#0B3D2E</color>
+    <color name="gold">#D4AF37</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/green</item>
+        <item name="android:colorPrimaryDark">@color/green</item>
+        <item name="android:colorAccent">@color/gold</item>
+        <item name="android:windowBackground">@color/green</item>
+    </style>
+    <style name="SplashTheme" parent="AppTheme"/>
+</resources>
